@@ -1,0 +1,10 @@
+# File thực thi / build
+*.exe
+*.o
+*.out
+
+# IDE / Editor
+.vs/
+.vscode/
+*.suo
+*.user
